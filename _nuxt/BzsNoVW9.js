@@ -1,1 +1,0 @@
-import{s as r,b as e,a,S as s}from"./u_hfwY-F.js";import{_ as i}from"./BNXXSSrw.js";import"./C3AZ3ob8.js";import"./CGyDY--U.js";import"./ChiWxh_Q.js";import"./CL6ADp30.js";var u={parser:a,get db(){return new s(2)},renderer:e,styles:r,init:i(t=>{t.state||(t.state={}),t.state.arrowMarkerAbsolute=t.arrowMarkerAbsolute},"init")};export{u as diagram};
