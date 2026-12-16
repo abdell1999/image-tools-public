@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function e(e){if(typeof window>`u`)return`/${e}`;let t=`/`;return t.endsWith(`_nuxt/`)&&(t=t.replace(`_nuxt/`,``)),new URL(e,new URL(t,window.location.origin)).href}export{e as t};
