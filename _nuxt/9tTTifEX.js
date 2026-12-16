@@ -1,0 +1,1 @@
+export{M as createArchitectureServices}from"./Bqb39UDA.js";import"./BugxhTSC.js";
