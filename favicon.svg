@@ -4,6 +4,9 @@
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2" />
     </linearGradient>
+    <filter id="shadow" filterUnits="userSpaceOnUse" x="0" y="0" width="120" height="120" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#000000" flood-opacity="0.25" />
+    </filter>
   </defs>
 
   <rect width="120" height="120" rx="28" fill="#4F46E5" />
@@ -15,5 +18,6 @@
 
   <path d="M 15 95 L 45 55 L 65 75 L 85 50 L 105 95 Z" fill="url(#mountains)" />
 
-  <text x="60" y="85" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="26" fill="#ffffff" text-anchor="middle" letter-spacing="2" style="text-shadow: 0px 4px 10px rgba(0,0,0,0.25);">ABR</text>
+  <!-- "ABR" in Segoe UI Black, as an outline so it looks the same on every system. -->
+  <path fill="#ffffff" filter="url(#shadow)" d="M42.6 85 41.8 81.65H36.37L35.51 85H29.58L35.85 66.79H42.65L48.56 85ZM39.15 70.76H39.02Q39 71.06 38.85 71.76Q38.69 72.46 37.31 77.75H40.79L39.52 72.8Q39.25 71.71 39.15 70.76ZM68.24 79.41Q68.24 82.09 66.36 83.55Q64.48 85 60.99 85H52.69V66.79H60.42Q67.67 66.79 67.67 71.2Q67.67 72.15 67.21 72.95Q66.76 73.74 65.82 74.34Q64.89 74.93 63.77 75.15V75.2Q65.07 75.35 66.1 75.97Q67.12 76.58 67.68 77.5Q68.24 78.42 68.24 79.41ZM61.84 72.15Q61.84 70.46 59.19 70.46H58.17V73.9H59.76Q60.68 73.9 61.26 73.42Q61.84 72.93 61.84 72.15ZM62.42 79.39Q62.42 78.6 61.84 78.09Q61.27 77.59 60.33 77.59H58.17V81.31H60Q61.12 81.31 61.77 80.79Q62.42 80.28 62.42 79.39ZM82.1 85 80.74 81.08Q80.35 79.92 79.72 79.26Q79.09 78.6 78.35 78.6H78.14V85H72.65V66.79H79.94Q83.76 66.79 85.58 68.05Q87.41 69.3 87.41 71.8Q87.41 73.68 86.35 74.95Q85.29 76.21 83.19 76.79V76.84Q84.35 77.19 85.11 77.99Q85.88 78.79 86.49 80.37L88.28 85ZM81.58 72.57Q81.58 71.66 81.02 71.12Q80.46 70.59 79.27 70.59H78.14V74.75H79.13Q80.23 74.75 80.91 74.13Q81.58 73.51 81.58 72.57Z" />
 </svg>
